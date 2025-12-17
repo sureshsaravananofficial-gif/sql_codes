@@ -1,0 +1,6 @@
+-- NATURAL JOIN 
+
+-- NOT NEED TO SPECIFY THE COLUMNS WHICH ONE IS SAME IN BOTH TABLES
+
+SELECT orderNumber, customerNumber, customerName
+FROM orders NATURAL JOIN customers;

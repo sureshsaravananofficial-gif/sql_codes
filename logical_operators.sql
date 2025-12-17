@@ -1,0 +1,25 @@
+-- LOGICAL OPERATORS
+
+-- AND , OR, NOT 
+
+-- AND OPERATOR
+
+SELECT * FROM payments;
+
+SELECT * FROM payments WHERE amount >= 40000 AND amount <=60000;
+
+-- NOT OPERATOR
+
+SELECT * FROM payments;
+
+SELECT * FROM payments WHERE NOT (amount >= 40000 AND amount <=60000);
+
+-- OR OPERATOR (SAME OUTPUT OF NOT OPERATOR)
+
+SELECT * FROM payments;
+
+SELECT * FROM payments WHERE amount <= 40000 OR amount >=60000;
+
+-- AND , OR OPERATOR ON SAME LINE {()SHOULD BE USE}
+
+SELECT * FROM PAYMENTS WHERE (amount <= 40000 OR amount >=60000) AND paymentDate >= '2005-05-24';

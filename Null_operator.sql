@@ -1,0 +1,5 @@
+-- NULL OPERATOR 
+
+SELECT * FROM orders WHERE comments IS NULL;
+
+SELECT * FROM orders WHERE comments IS NOT NULL;
